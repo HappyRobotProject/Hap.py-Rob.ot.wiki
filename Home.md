@@ -2,7 +2,7 @@
 
 This is an exploration and experiment in Social networking.
 
-I would like to see how the social media world responds to some scripted interaction.  The Happy Robot (Rob) will use some basic logic to consume popular topics and then it will follow authors of those trending topics.  Hopefully we will get some follows back.
+I would like to see how the social media world responds to some scripted interaction.  The Happy Robot (Rob) will use some basic logic to consume popular topics on various social media, and then it will follow authors of those trending topics.  Hopefully we will get some follows back.
 
 Rob will also generate some content, updates on trending topics, some sentiment analysis, etc all scripted and see if that draws some followers.
 
@@ -12,4 +12,4 @@ Rob will also generate some content, updates on trending topics, some sentiment 
 
 There is a real person, but for the purpose of the experiment, all of the actions will be scripted and based on logic gates and decision trees.
 
-I'll post all the code in this GitHub repository.
+All the code in this GitHub repository.
